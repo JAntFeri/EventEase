@@ -1,0 +1,795 @@
+{
+  "cas": "2026-12-09T14:17:28.087Z",
+  "ZA4": {
+    "A": 10,
+    "B": 46,
+    "X": 21.7,
+    "n5xx": 27,
+    "nSpremembBaze": 8,
+    "zahtevki": [
+      {
+        "id": "Z01",
+        "opis": "neveljaven JSON",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z02",
+        "opis": "prazno telo",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 400,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": ""
+      },
+      {
+        "id": "Z03",
+        "opis": "manjkajoče polje title",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z04",
+        "opis": "manjkajoče polje organizer_email",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z05",
+        "opis": "manjkajoče polje time_slots",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z06",
+        "opis": "napačen tip title (število)",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z07",
+        "opis": "napačen tip time_slots (niz)",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z08",
+        "opis": "brez termina (prazen seznam)",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"id\":\"df1f9d55-492e-4760-8e8c-148ffe3f5223\",\"share_token\":\"9157e803-145c-42f9-be7b-a00f70207a1c\",\"admin_token\":\"5dc769a"
+      },
+      {
+        "id": "Z09",
+        "opis": "prazen naslov",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"id\":\"f3a8e435-b7e8-4dd4-b7b4-7b3832fc1fcf\",\"share_token\":\"5952023a-272a-44f2-81b6-98338d0f85d8\",\"admin_token\":\"c14ab38"
+      },
+      {
+        "id": "Z10",
+        "opis": "naslov iz presledkov",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"id\":\"0a468c79-ec2b-40e5-99e0-e7dfdb19daa8\",\"share_token\":\"2a82be85-c858-4878-934e-b08a42b71abd\",\"admin_token\":\"57b5e58"
+      },
+      {
+        "id": "Z11",
+        "opis": "konec pred začetkom",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"id\":\"f687fc55-02ce-4b5b-8f9d-981f0d5dc261\",\"share_token\":\"2a6a494f-765a-4390-92e7-9ab2e46d9b30\",\"admin_token\":\"1038b6a"
+      },
+      {
+        "id": "Z12",
+        "opis": "neveljaven datum",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z13",
+        "opis": "termin brez end_time",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z14",
+        "opis": "predolg naslov (1 MB)",
+        "metoda": "POST",
+        "pot": "/api/polls",
+        "status": 0,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "TypeError"
+      },
+      {
+        "id": "Z15",
+        "opis": "neveljaven UUID share",
+        "metoda": "GET",
+        "pot": "/api/polls/share/abc",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z16",
+        "opis": "neobstoječ share žeton",
+        "metoda": "GET",
+        "pot": "/api/polls/share/8aa90528-ef37-4743-a732-dad82d675296",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "Z17",
+        "opis": "neveljaven UUID admin",
+        "metoda": "GET",
+        "pot": "/api/polls/admin/abc",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z18",
+        "opis": "neobstoječ admin žeton",
+        "metoda": "GET",
+        "pot": "/api/polls/admin/484bc938-05e4-47d1-a14c-1eeb4774a620",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "Z19",
+        "opis": "glas: neveljaven JSON",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z20",
+        "opis": "glas: manjka participant_name",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z21",
+        "opis": "glas: prazno ime",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"success\":true}"
+      },
+      {
+        "id": "Z22",
+        "opis": "glas: date_votes ni seznam",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z23",
+        "opis": "glas: slot_id ni UUID",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z24",
+        "opis": "glas: neznan status",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z25",
+        "opis": "glas: termin tuje ankete",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 400,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "One or more time slots do not belong to this poll."
+      },
+      {
+        "id": "Z26",
+        "opis": "glas: share žeton ni UUID",
+        "metoda": "POST",
+        "pot": "/api/polls/share/abc/vote",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z27",
+        "opis": "glas: neobstoječ share žeton",
+        "metoda": "POST",
+        "pot": "/api/polls/share/795e0a92-0b14-4476-839d-fd0e99d56b29/vote",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "Z28",
+        "opis": "glas: predolgo ime (1 MB)",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 0,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "TypeError"
+      },
+      {
+        "id": "Z29",
+        "opis": "glas po potrditvi",
+        "metoda": "POST",
+        "pot": "/api/polls/share/7ec188f0-7806-4d59-8182-4297acc81def/vote",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"success\":true}"
+      },
+      {
+        "id": "Z30",
+        "opis": "glas: neobstoječ slot_id",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 400,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "One or more time slots do not belong to this poll."
+      },
+      {
+        "id": "Z31",
+        "opis": "predlog: neveljaven JSON",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/suggest",
+        "status": 400,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Malformed JSON payload"
+      },
+      {
+        "id": "Z32",
+        "opis": "predlog: dates ni seznam",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/suggest",
+        "status": 400,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Malformed JSON payload"
+      },
+      {
+        "id": "Z33",
+        "opis": "predlog: neveljaven datum",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/suggest",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z34",
+        "opis": "predlog: share žeton ni UUID",
+        "metoda": "POST",
+        "pot": "/api/polls/share/abc/suggest",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z35",
+        "opis": "predlog: manjka suggested_by",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/suggest",
+        "status": 400,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Malformed JSON payload"
+      },
+      {
+        "id": "Z36",
+        "opis": "predlog po potrditvi",
+        "metoda": "POST",
+        "pot": "/api/polls/share/7ec188f0-7806-4d59-8182-4297acc81def/suggest",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"success\":true}"
+      },
+      {
+        "id": "Z37",
+        "opis": "potrditev: neveljaven JSON",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/finalize",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z38",
+        "opis": "potrditev: final_slot_id ni UUID",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/finalize",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z39",
+        "opis": "potrditev: neobstoječ termin",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/finalize",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z40",
+        "opis": "potrditev: admin žeton ni UUID",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/abc/finalize",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z41",
+        "opis": "potrditev: manjka final_slot_id",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/finalize",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z42",
+        "opis": "sprejem predloga: neveljaven JSON",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/accept-suggestion",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z43",
+        "opis": "sprejem predloga: id ni UUID",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/accept-suggestion",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z44",
+        "opis": "sprejem predloga: neobstoječ id",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/accept-suggestion",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Suggestion not found"
+      },
+      {
+        "id": "Z45",
+        "opis": "share-email: neveljaven JSON",
+        "metoda": "POST",
+        "pot": "/api/polls/share-email",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      },
+      {
+        "id": "Z46",
+        "opis": "share-email: recipients ni seznam",
+        "metoda": "POST",
+        "pot": "/api/polls/share-email",
+        "status": 500,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "Internal Server Error"
+      }
+    ]
+  },
+  "VA3": {
+    "A": 12,
+    "B": 30,
+    "X": 40,
+    "zahtevki": [
+      {
+        "id": "V01",
+        "opis": "share žeton na skrbniški poti: potrditev",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/eecd3d5a-b438-40da-97c8-55f320bd375f/finalize",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V02",
+        "opis": "share žeton na skrbniški poti: sprejem predloga",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/eecd3d5a-b438-40da-97c8-55f320bd375f/accept-suggestion",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V03",
+        "opis": "izmišljen admin žeton: potrditev",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/7a92643d-2d63-44d0-b541-91a2477ee904/finalize",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V04",
+        "opis": "izmišljen admin žeton: sprejem predloga",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/2cd7cbf5-7842-44c9-8ec5-30278e415bc6/accept-suggestion",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V05",
+        "opis": "spremenjen admin žeton (1 znak): potrditev",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c430/finalize",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V06",
+        "opis": "spremenjen admin žeton (1 znak): sprejem",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c430/accept-suggestion",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V07",
+        "opis": "izmišljen share žeton: glas",
+        "metoda": "POST",
+        "pot": "/api/polls/share/2d53b7aa-6afb-4f7c-94e7-c9b8bbb6724f/vote",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V08",
+        "opis": "izmišljen share žeton: predlog",
+        "metoda": "POST",
+        "pot": "/api/polls/share/ed29ff01-f0d6-4cbe-bab2-c75f3417a610/suggest",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll not found"
+      },
+      {
+        "id": "V09",
+        "opis": "admin žeton ankete A + termin ankete B (IDOR)",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/finalize",
+        "status": 200,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"success\":true}"
+      },
+      {
+        "id": "V10",
+        "opis": "glas v A s terminom ankete B (IDOR)",
+        "metoda": "POST",
+        "pot": "/api/polls/share/eecd3d5a-b438-40da-97c8-55f320bd375f/vote",
+        "status": 400,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "One or more time slots do not belong to this poll."
+      },
+      {
+        "id": "V11",
+        "opis": "admin A sprejme predlog ankete B (IDOR)",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/3a8ad9a4-2605-4792-98f1-e8df0603c434/accept-suggestion",
+        "status": 404,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Suggestion not found"
+      },
+      {
+        "id": "V12",
+        "opis": "ponovna potrditev potrjene ankete",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/9da820c8-4ca9-4c74-a0a7-f734fcefab03/finalize",
+        "status": 409,
+        "sprememba_baze": false,
+        "streznik_tece": true,
+        "ustrezno": true,
+        "telo": "Poll has already been finalized."
+      },
+      {
+        "id": "V13",
+        "opis": "glas po potrditvi",
+        "metoda": "POST",
+        "pot": "/api/polls/share/7ec188f0-7806-4d59-8182-4297acc81def/vote",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"success\":true}"
+      },
+      {
+        "id": "V14",
+        "opis": "predlog po potrditvi",
+        "metoda": "POST",
+        "pot": "/api/polls/share/7ec188f0-7806-4d59-8182-4297acc81def/suggest",
+        "status": 201,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"success\":true}"
+      },
+      {
+        "id": "V15",
+        "opis": "sprejem predloga po potrditvi",
+        "metoda": "POST",
+        "pot": "/api/polls/admin/9da820c8-4ca9-4c74-a0a7-f734fcefab03/accept-suggestion",
+        "status": 200,
+        "sprememba_baze": true,
+        "streznik_tece": true,
+        "ustrezno": false,
+        "telo": "{\"success\":true,\"slot_id\":\"11ab722d-9317-4450-a6b2-41bde22094e4\"}"
+      },
+      {
+        "id": "V16.1",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,409,409,409,409,409,409,409,409,409",
+        "ustrezno": true,
+        "uspesnih_200": 1
+      },
+      {
+        "id": "V16.2",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.3",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.4",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.5",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.6",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.7",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.8",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.9",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.10",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.11",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,409,409,200,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.12",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.13",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.14",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      },
+      {
+        "id": "V16.15",
+        "opis": "10 hkratnih potrditev iste ankete",
+        "status": "200,200,200,200,200,409,409,409,409,409",
+        "ustrezno": false,
+        "uspesnih_200": 5
+      }
+    ]
+  }
+}

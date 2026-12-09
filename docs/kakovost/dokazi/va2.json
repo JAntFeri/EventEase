@@ -1,0 +1,22 @@
+{
+  "ankete": 20000,
+  "socasnih": 50,
+  "trajanje_s": 9.632,
+  "kode": {
+    "201": 19998,
+    "500": 2
+  },
+  "zetonov": 59994,
+  "dvojnikov_v_vzorcu": 0,
+  "dvojniki_v_celotni_bazi": "0",
+  "monobit": {
+    "bitov": 7319268,
+    "enic": 3661373,
+    "p": 0.1986
+  },
+  "chi2_nibble": {
+    "chi2": 14.44,
+    "df": 15,
+    "kriticna_0_01": 30.58
+  }
+}

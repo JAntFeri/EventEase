@@ -1,0 +1,420 @@
+{
+  "VA1": {
+    "polja_odgovora_share": [
+      "id",
+      "title",
+      "description",
+      "organizer_email",
+      "is_finalized",
+      "final_slot_id",
+      "time_slots[].id",
+      "time_slots[].start_time",
+      "time_slots[].end_time",
+      "votes[].participant_name",
+      "votes[].participant_email",
+      "votes[].date_votes[].slot_id",
+      "votes[].date_votes[].status"
+    ],
+    "vsebuje_organizer_email": true,
+    "vsebuje_participant_emaile": [
+      "ana.va1@example.com",
+      "bojan.va1@example.com"
+    ],
+    "vsebuje_admin_token": false,
+    "eposta_udelezencem_vsebuje_admin_token": false,
+    "stevilo_eposte_udelezencem": 2
+  },
+  "VA6": {
+    "a_poti": [
+      {
+        "pot": "POST /api/polls (organizer_email = tuj naslov)",
+        "status": 201,
+        "poslanih_na_tuj_naslov": 0
+      },
+      {
+        "pot": "GET /api/polls/share/:t (izmišljen)",
+        "status": 404,
+        "poslanih_na_tuj_naslov": 0
+      },
+      {
+        "pot": "POST /api/polls/share/:t/vote (izmišljen)",
+        "status": 404,
+        "poslanih_na_tuj_naslov": 0
+      },
+      {
+        "pot": "POST /api/polls/share/:t/suggest (izmišljen)",
+        "status": 404,
+        "poslanih_na_tuj_naslov": 0
+      },
+      {
+        "pot": "GET /api/polls/admin/:t (izmišljen)",
+        "status": 404,
+        "poslanih_na_tuj_naslov": 0
+      },
+      {
+        "pot": "POST /api/polls/admin/:t/finalize (izmišljen)",
+        "status": 404,
+        "poslanih_na_tuj_naslov": 0
+      },
+      {
+        "pot": "POST /api/polls/admin/:t/accept-suggestion (izmišljen)",
+        "status": 404,
+        "poslanih_na_tuj_naslov": 0
+      },
+      {
+        "pot": "POST /api/polls/share-email (brez žetona)",
+        "status": 200,
+        "poslanih_na_tuj_naslov": 1
+      }
+    ],
+    "N_rele": 1,
+    "b_kode_ankete": "201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201,201",
+    "b_kode_eposta": "200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200,200",
+    "b_nad_mejo": 10,
+    "b_429": 0,
+    "X_429": 0
+  },
+  "FU4": {
+    "primeri": [
+      {
+        "ime": "T01 zimski čas",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-01-15T18:00:00",
+          "end_time": "2027-01-15T19:00:00"
+        },
+        "shranjeno": [
+          "2027-01-15 18:00:00+00",
+          "2027-01-15 19:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-01-15T18:00",
+          "2027-01-15T19:00"
+        ],
+        "eposta_vrstica": "2027-01-15 18:00:00+00 - 2027-01-15 19:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-01-15T19:00",
+        "ics_DTEND_lokalno": "2027-01-15T20:00",
+        "ics_ok": false,
+        "admin_token": "1c4e6854-6055-44d5-9859-5435a2d99b6e",
+        "share_token": "595cad7b-f517-4d15-942b-9eefb7d3c782"
+      },
+      {
+        "ime": "T02 poletni čas",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-07-15T18:00:00",
+          "end_time": "2027-07-15T19:00:00"
+        },
+        "shranjeno": [
+          "2027-07-15 18:00:00+00",
+          "2027-07-15 19:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-07-15T18:00",
+          "2027-07-15T19:00"
+        ],
+        "eposta_vrstica": "2027-07-15 18:00:00+00 - 2027-07-15 19:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-07-15T20:00",
+        "ics_DTEND_lokalno": "2027-07-15T21:00",
+        "ics_ok": false,
+        "admin_token": "be62becd-39f8-4d7f-aee4-302f62ca33c4",
+        "share_token": "7137229c-8f37-423d-9f9f-c9dc8c98fe59"
+      },
+      {
+        "ime": "T03 dan prehoda na poletni čas",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-03-28T10:00:00",
+          "end_time": "2027-03-28T11:00:00"
+        },
+        "shranjeno": [
+          "2027-03-28 10:00:00+00",
+          "2027-03-28 11:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-03-28T10:00",
+          "2027-03-28T11:00"
+        ],
+        "eposta_vrstica": "2027-03-28 10:00:00+00 - 2027-03-28 11:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-03-28T12:00",
+        "ics_DTEND_lokalno": "2027-03-28T13:00",
+        "ics_ok": false,
+        "admin_token": "78685c6c-4f58-4533-bf09-e251d3174b38",
+        "share_token": "f962bbad-3850-4a4f-8214-961c59c98e4d"
+      },
+      {
+        "ime": "T04 dan prehoda na zimski čas",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-10-31T10:00:00",
+          "end_time": "2027-10-31T11:00:00"
+        },
+        "shranjeno": [
+          "2027-10-31 10:00:00+00",
+          "2027-10-31 11:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-10-31T10:00",
+          "2027-10-31T11:00"
+        ],
+        "eposta_vrstica": "2027-10-31 10:00:00+00 - 2027-10-31 11:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-10-31T11:00",
+        "ics_DTEND_lokalno": "2027-10-31T12:00",
+        "ics_ok": false,
+        "admin_token": "450edac3-3aa8-4180-be4e-9affbcbe1e29",
+        "share_token": "b225f69b-c278-49eb-868f-d1cd514c9721"
+      },
+      {
+        "ime": "T05 00:00 (zima)",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-02-10T00:00:00",
+          "end_time": "2027-02-10T01:00:00"
+        },
+        "shranjeno": [
+          "2027-02-10 00:00:00+00",
+          "2027-02-10 01:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-02-10T00:00",
+          "2027-02-10T01:00"
+        ],
+        "eposta_vrstica": "2027-02-10 00:00:00+00 - 2027-02-10 01:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-02-10T01:00",
+        "ics_DTEND_lokalno": "2027-02-10T02:00",
+        "ics_ok": false,
+        "admin_token": "04066069-056c-43d2-a36f-a641853fe343",
+        "share_token": "ab75a82f-c2f4-47e8-b3fb-54667f26f5e4"
+      },
+      {
+        "ime": "T06 23:00 (zima)",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-02-10T23:00:00",
+          "end_time": "2027-02-10T00:00:00"
+        },
+        "shranjeno": [
+          "2027-02-10 23:00:00+00",
+          "2027-02-10 00:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-02-10T23:00",
+          "2027-02-11T00:00"
+        ],
+        "eposta_vrstica": null,
+        "eposta_ok": false,
+        "ics_poslan": false,
+        "ics_DTSTART_lokalno": null,
+        "ics_DTEND_lokalno": null,
+        "ics_ok": false,
+        "admin_token": "acd0f52a-8426-4b7a-8081-22d766901bec",
+        "share_token": "370f2dca-0711-4f53-bf4d-af5db3bb8337"
+      },
+      {
+        "ime": "T07 23:30 (zima)",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-02-11T23:30:00",
+          "end_time": "2027-02-11T00:30:00"
+        },
+        "shranjeno": [
+          "2027-02-11 23:30:00+00",
+          "2027-02-11 00:30:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-02-11T23:30",
+          "2027-02-12T00:30"
+        ],
+        "eposta_vrstica": null,
+        "eposta_ok": false,
+        "ics_poslan": false,
+        "ics_DTSTART_lokalno": null,
+        "ics_DTEND_lokalno": null,
+        "ics_ok": false,
+        "admin_token": "cdcaefa1-4028-4eb4-9dcc-71aeb250213d",
+        "share_token": "c5e67ab3-a7d3-4c2c-ac6e-352be7b32480"
+      },
+      {
+        "ime": "T08 29. 2.",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2028-02-29T12:00:00",
+          "end_time": "2028-02-29T13:00:00"
+        },
+        "shranjeno": [
+          "2028-02-29 12:00:00+00",
+          "2028-02-29 13:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2028-02-29T12:00",
+          "2028-02-29T13:00"
+        ],
+        "eposta_vrstica": "2028-02-29 12:00:00+00 - 2028-02-29 13:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2028-02-29T13:00",
+        "ics_DTEND_lokalno": "2028-02-29T14:00",
+        "ics_ok": false,
+        "admin_token": "337bf7a9-11fb-4a19-9eae-08675ab69a61",
+        "share_token": "1e593584-9662-4021-9ec3-eedc7933a597"
+      },
+      {
+        "ime": "T09 brskalnik v New Yorku",
+        "pas_brskalnika": "America/New_York",
+        "poslano_strezniku": {
+          "start_time": "2027-05-05T18:00:00",
+          "end_time": "2027-05-05T19:00:00"
+        },
+        "shranjeno": [
+          "2027-05-05 18:00:00+00",
+          "2027-05-05 19:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-05-05T18:00",
+          "2027-05-05T19:00"
+        ],
+        "eposta_vrstica": "2027-05-05 18:00:00+00 - 2027-05-05 19:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-05-05T14:00",
+        "ics_DTEND_lokalno": "2027-05-05T15:00",
+        "ics_ok": false,
+        "admin_token": "c8af9fee-812c-4192-adf0-878aaf347c87",
+        "share_token": "bec7704e-1f71-4c92-8b42-58d3d97e495c"
+      },
+      {
+        "ime": "T10 00:00 (poletje)",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-08-01T00:00:00",
+          "end_time": "2027-08-01T01:00:00"
+        },
+        "shranjeno": [
+          "2027-08-01 00:00:00+00",
+          "2027-08-01 01:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-08-01T00:00",
+          "2027-08-01T01:00"
+        ],
+        "eposta_vrstica": "2027-08-01 00:00:00+00 - 2027-08-01 01:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-08-01T02:00",
+        "ics_DTEND_lokalno": "2027-08-01T03:00",
+        "ics_ok": false,
+        "admin_token": "35b166c6-8cb2-4f74-b44e-40b8633be09b",
+        "share_token": "26df3ef9-9c0f-4ab1-8f33-0fa88eea8409"
+      },
+      {
+        "ime": "T11 23:00 (poletje)",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-06-20T23:00:00",
+          "end_time": "2027-06-20T00:00:00"
+        },
+        "shranjeno": [
+          "2027-06-20 23:00:00+00",
+          "2027-06-20 00:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-06-20T23:00",
+          "2027-06-21T00:00"
+        ],
+        "eposta_vrstica": null,
+        "eposta_ok": false,
+        "ics_poslan": false,
+        "ics_DTSTART_lokalno": null,
+        "ics_DTEND_lokalno": null,
+        "ics_ok": false,
+        "admin_token": "956ae266-8cf8-4355-a3b0-08ca1ee54aae",
+        "share_token": "7d67a8f1-628f-4d89-bc2b-b8cbbc98e9f5"
+      },
+      {
+        "ime": "T12 09:00 (zima)",
+        "pas_brskalnika": "Europe/Ljubljana",
+        "poslano_strezniku": {
+          "start_time": "2027-12-01T09:00:00",
+          "end_time": "2027-12-01T10:00:00"
+        },
+        "shranjeno": [
+          "2027-12-01 09:00:00+00",
+          "2027-12-01 10:00:00+00"
+        ],
+        "potrditev_status": 200,
+        "pricakovano": [
+          "2027-12-01T09:00",
+          "2027-12-01T10:00"
+        ],
+        "eposta_vrstica": "2027-12-01 09:00:00+00 - 2027-12-01 10:00:00+00",
+        "eposta_ok": true,
+        "ics_poslan": true,
+        "ics_DTSTART_lokalno": "2027-12-01T10:00",
+        "ics_DTEND_lokalno": "2027-12-01T11:00",
+        "ics_ok": false,
+        "admin_token": "83d6cd7a-dbf9-4b95-a402-f4294ba9b8ff",
+        "share_token": "548ebe79-4ca5-40c5-a9ca-e4209f7f7ea3"
+      }
+    ]
+  },
+  "ZA5": [
+    {
+      "nacin": "ok",
+      "zahtevkov": 20,
+      "A_2s": 20,
+      "A_5s": 20,
+      "mediana_ms": 43,
+      "max_ms": 75,
+      "kode": "201,201,201,201,201,201,201,201,201,201,200,200,200,200,200,200,200,200,200,200"
+    },
+    {
+      "nacin": "down",
+      "zahtevkov": 20,
+      "A_2s": 19,
+      "A_5s": 19,
+      "mediana_ms": 46,
+      "max_ms": 85,
+      "kode": "201,500,201,201,201,201,201,201,201,201,200,200,200,200,200,200,200,200,200,200"
+    },
+    {
+      "nacin": "500",
+      "zahtevkov": 20,
+      "A_2s": 20,
+      "A_5s": 20,
+      "mediana_ms": 57,
+      "max_ms": 130,
+      "kode": "201,201,201,201,201,201,201,201,201,201,200,200,200,200,200,200,200,200,200,200"
+    },
+    {
+      "nacin": "hang",
+      "zahtevkov": 20,
+      "A_2s": 0,
+      "A_5s": 0,
+      "mediana_ms": 10025,
+      "max_ms": 30012,
+      "kode": "0,0,0,0,0,0,0,500,0,500,500,500,500,500,500,500,500,500,500,500"
+    }
+  ],
+  "ZA5_po_hang_streznik_odgovarja": false
+}

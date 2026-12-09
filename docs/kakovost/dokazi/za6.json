@@ -1,0 +1,37 @@
+[
+  {
+    "ponovitev": 1,
+    "T_obn_s": "> 120 (ni obnove)",
+    "vsebnik_se_ni_koncal": true,
+    "potrjenih_pred_sesutjem": 2555,
+    "izgubljenih": 0
+  },
+  {
+    "ponovitev": 2,
+    "T_obn_s": "> 120 (ni obnove)",
+    "vsebnik_se_ni_koncal": true,
+    "potrjenih_pred_sesutjem": 2424,
+    "izgubljenih": 0
+  },
+  {
+    "ponovitev": 3,
+    "T_obn_s": "> 120 (ni obnove)",
+    "vsebnik_se_ni_koncal": true,
+    "potrjenih_pred_sesutjem": 2179,
+    "izgubljenih": 0
+  },
+  {
+    "ponovitev": 4,
+    "T_obn_s": "> 120 (ni obnove)",
+    "vsebnik_se_ni_koncal": true,
+    "potrjenih_pred_sesutjem": 2722,
+    "izgubljenih": 0
+  },
+  {
+    "ponovitev": 5,
+    "T_obn_s": "> 120 (ni obnove)",
+    "vsebnik_se_ni_koncal": true,
+    "potrjenih_pred_sesutjem": 2477,
+    "izgubljenih": 0
+  }
+]

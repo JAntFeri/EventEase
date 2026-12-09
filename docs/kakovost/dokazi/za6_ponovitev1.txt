@@ -1,0 +1,21 @@
+{
+  ponovitev: 1,
+  T_obn_s: '> 120 (ni obnove)',
+  vsebnik_se_ni_koncal: true,
+  potrjenih_pred_sesutjem: 2025,
+  izgubljenih: 0
+}
+node:internal/process/per_thread:225
+      throw new ErrnoException(err, 'kill');
+            ^
+
+Error: kill ESRCH
+    at process.kill (node:internal/process/per_thread:225:13)
+    at file:///home/jurea/Documents/%C5%A0ola/Dodiplomski/Praktikum2/tests/kakovost/za6.mjs:50:39
+    at process.processTicksAndRejections (node:internal/process/task_queues:95:5) {
+  errno: -3,
+  code: 'ESRCH',
+  syscall: 'kill'
+}
+
+Node.js v20.19.2

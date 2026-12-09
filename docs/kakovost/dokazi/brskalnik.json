@@ -1,0 +1,557 @@
+{
+  "ZI5_axe_light": {
+    "začetna stran": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 2,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "čarovnik": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 8,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "povabilo": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 35,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "glasovanje": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 35,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "skrbniški pogled": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 12,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ]
+  },
+  "ZI5_axe_dark": {
+    "začetna stran": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 1,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "čarovnik": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 8,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "povabilo": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 34,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "glasovanje": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 34,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ],
+    "skrbniški pogled": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "vozlisc": 9,
+        "opis": "Elements must meet minimum color contrast ratio thresholds"
+      }
+    ]
+  },
+  "ZI5_tipkovnica": {
+    "html_lang": "en",
+    "fokus_povabilo": [
+      "input[Vpiši svoje ime...]:",
+      "input[ime@example.com]:",
+      "button:←",
+      "button:→",
+      "button:1",
+      "button:2",
+      "button:3",
+      "button:4",
+      "button:5",
+      "button:6",
+      "button:7",
+      "button:8",
+      "button:9",
+      "button:10",
+      "button:11",
+      "button:12",
+      "button:13",
+      "button:14",
+      "button:15",
+      "button:16",
+      "button:17",
+      "button:18",
+      "button:19",
+      "button:20",
+      "button:21",
+      "button:22",
+      "button:23",
+      "button:24",
+      "button:25",
+      "button:26",
+      "button:27",
+      "button:28",
+      "button:29",
+      "button:30",
+      "button:31",
+      "button:Potrdi udeležbo",
+      "button:Predlagaj nov datum",
+      "body:ORGANIZATOR VAS VABI\n\n[KAK] ZI"
+    ],
+    "fokus_admin": [
+      "button:Potrdi izbran termin in obvest",
+      "body:SKRBNIŠKI POGLED\n\n[KAK] ZI-5 t"
+    ]
+  },
+  "FU4_pogledi": [
+    {
+      "ime": "T01 zimski čas",
+      "pricakovano": "18:00–19:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T02 poletni čas",
+      "pricakovano": "18:00–19:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T03 dan prehoda na poletni čas",
+      "pricakovano": "10:00–11:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T04 dan prehoda na zimski čas",
+      "pricakovano": "10:00–11:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T05 00:00 (zima)",
+      "pricakovano": "00:00–01:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T06 23:00 (zima)",
+      "pricakovano": "23:00–00:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T07 23:30 (zima)",
+      "pricakovano": "23:30–00:30",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T08 29. 2.",
+      "pricakovano": "12:00–13:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T09 brskalnik v New Yorku",
+      "pricakovano": "18:00–19:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T10 00:00 (poletje)",
+      "pricakovano": "00:00–01:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T11 23:00 (poletje)",
+      "pricakovano": "23:00–00:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    },
+    {
+      "ime": "T12 09:00 (zima)",
+      "pricakovano": "09:00–10:00",
+      "admin_ok": true,
+      "udelezenec_ok": true,
+      "admin_izsek": "",
+      "udel_izsek": ""
+    }
+  ],
+  "VA4": [
+    {
+      "i": 0,
+      "tovor": "<script>alert(1)</script>",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 1,
+      "tovor": "\"><img src=x onerror=alert(2)>",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": true,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 2,
+      "tovor": "<svg onload=alert(3)>",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": true,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 3,
+      "tovor": "javascript:alert(4)",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 4,
+      "tovor": "<iframe src=\"javascript:alert(5)\">",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 5,
+      "tovor": "'><details open ontoggle=alert(6)>",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": true,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 6,
+      "tovor": "{{7*7}}",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 7,
+      "tovor": "${alert(8)}",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 8,
+      "tovor": "<a href=\"https://zlonamerno.example\">klik</a>",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 9,
+      "tovor": "<b>krepko</b>",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 10,
+      "tovor": "' OR '1'='1",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 11,
+      "tovor": "'; DROP TABLE polls; --",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 12,
+      "tovor": "\" OR \"\"=\"",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 13,
+      "tovor": "1; SELECT pg_sleep(5)--",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 14,
+      "tovor": "') UNION SELECT admin_token FROM polls--",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 15,
+      "tovor": "\\'; --",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 16,
+      "tovor": "%27%20OR%201=1",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 17,
+      "tovor": "Robert'); DELETE FROM votes;--",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 18,
+      "tovor": "$1",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 19,
+      "tovor": "\u0000null",
+      "ustvarjanje": "Predpogoj: ustvarjanje ankete vrnilo HTTP 500"
+    },
+    {
+      "i": 20,
+      "tovor": "Naslov\r\nBcc: zrtev@example.org",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 21,
+      "tovor": "x\r\nSubject: ponaredek",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 22,
+      "tovor": "a@example.org\r\nCc: b@example.org",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 23,
+      "tovor": "\nContent-Type: text/html",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 24,
+      "tovor": "=?utf-8?b?PHNjcmlwdD4=?=",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 25,
+      "tovor": "\"}],\"to\":[\"zrtev@example.org",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 26,
+      "tovor": "\\\"},{\"x\":\"",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 27,
+      "tovor": "BEGIN:VEVENT\r\nSUMMARY:vrinjen",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 28,
+      "tovor": "čšž 🎉 ÄÖÜ",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    },
+    {
+      "i": 29,
+      "tovor": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "glas": 201,
+      "predlog": 201,
+      "dialogov": 0,
+      "ohranjeno": true,
+      "eposte": 2,
+      "eposta_html_neubezana": false,
+      "eposta_prejemniki_spremenjeni": false
+    }
+  ]
+}

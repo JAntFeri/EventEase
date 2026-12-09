@@ -1,0 +1,19 @@
+{
+  "VU": 20,
+  "trajanje_s": 600,
+  "email_delez": 0.1,
+  "veljavnih": 8195,
+  "n5xx": 0,
+  "prekinjenih": 0,
+  "kode": {
+    "200": 4000,
+    "201": 4195
+  },
+  "sesutja": [],
+  "X_odpovedi": 0,
+  "N_crash": 0,
+  "rss_mb_min_max": [
+    15.7,
+    15.9
+  ]
+}

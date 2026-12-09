@@ -1,0 +1,7 @@
+TIME                          PID  UID  GID SIG     COREFILE EXE                                                                                                                                 SIZE
+Wed 2026-12-09 15:19:32 CET 61025 1000 1000 SIGSEGV present  <scratchpad>/fast/bin/logic   235K
+Wed 2026-12-09 15:20:29 CET 66077 1000 1000 SIGSEGV present  <scratchpad>/fast/bin/logic 227.1K
+Wed 2026-12-09 15:25:45 CET 81192 1000 1000 SIGSEGV present  <scratchpad>/fast/bin/logic   315K
+Wed 2026-12-09 15:26:05 CET 84285 1000 1000 SIGSEGV present  <scratchpad>/fast/bin/logic 200.3K
+Wed 2026-12-09 15:26:16 CET 88481 1000 1000 SIGSEGV present  <scratchpad>/fast/bin/logic 190.7K
+Wed 2026-12-09 15:27:59 CET 89980 1000 1000 SIGSEGV present  <scratchpad>/fast/bin/logic 267.8K
